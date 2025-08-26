@@ -24,7 +24,3 @@ This project demonstrates **frontend development skills** using **HTML, CSS (Tai
 
 ---
 
-## 🚀 Live Demo
-👉 [Click here to try it out](https://your-username.github.io/startup-name-generator/)
-
----
