@@ -117,7 +117,7 @@ function createCard(name) {
   });
   btnContainer.appendChild(favBtn);
 
-  card.appendChild(title);
+  //card.appendChild(title);
   card.appendChild(btnContainer);
 
   return card;
@@ -202,7 +202,7 @@ searchBar.addEventListener("input", (e) => {
   Array.from(cards).forEach(card => {
     const name = card.querySelector("h3").textContent.toLowerCase();
     if(name.includes(searchTerm)) {
-      card.style.display = "flex";
+      card.style.display = "";
     } else{
       card.style.display = "none";
     }
