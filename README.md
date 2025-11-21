@@ -5,11 +5,9 @@ This project demonstrates **frontend development skills** using **HTML, CSS (Tai
 
 ---
 
-🚀 Demo
+🚀 Link
 
-
-
-https://github.com/user-attachments/assets/a17f58a2-8915-4c58-b149-dc1cc876c681
+https://jovial-cactus-220d08.netlify.app/
 
 
 
